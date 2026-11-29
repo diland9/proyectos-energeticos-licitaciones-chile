@@ -1,0 +1,82 @@
+{
+ "pruebas_mediana_meses_no_censurado": 5.0,
+ "pruebas_media_meses_no_censurado": 5.2,
+ "pruebas_n_no_censurado": 10,
+ "pruebas_hoy_mediana_meses": 4.0,
+ "cod_almacenamiento": {
+  "n": 31,
+  "pct_con_atraso": 35.483870967741936,
+  "atraso_medio_meses": 1.7741935483870968,
+  "atraso_medio_atrasados": 5.0,
+  "mw_con_atraso": 887.0,
+  "mw_total": 3606.0
+ },
+ "cod_generacion": {
+  "n": 40,
+  "pct_con_atraso": 77.5,
+  "atraso_medio_meses": 6.875,
+  "atraso_medio_atrasados": 8.870967741935484,
+  "mw_con_atraso": 853.0,
+  "mw_total": 1917.0
+ },
+ "cod_transmision": {
+  "n": 47,
+  "pct_con_atraso": 42.5531914893617,
+  "atraso_medio_meses": 3.5531914893617023,
+  "atraso_medio_atrasados": 8.35,
+  "mw_con_atraso": 0.0,
+  "mw_total": 0.0
+ },
+ "meta6000_base": "2027-02-01",
+ "meta6000_conservador": "2027-05-01",
+ "proyeccion_fin_2026": {
+  "base": 5809.0,
+  "conservador": 3880.0
+ },
+ "proyeccion_fin_2027": {
+  "base": 9860.0,
+  "conservador": 9133.0
+ },
+ "upside_aprobado_mw": 5823.0,
+ "upside_declarado_cne_mw": 849.0,
+ "upside_seia_eval_mw": 2551.0,
+ "seia_alm_aprobados_n": 30,
+ "seia_alm_aprobados_a_construccion_n": 0,
+ "config_fisica_mw": {
+  "Híbrido (asociado a generación)": 5260.0,
+  "Stand-alone / sin asociación identificada": 3699.0
+ },
+ "foto": {
+  "mes": "2026-10-01",
+  "operacion_mw": 3880.0,
+  "pruebas_mw": 2887.0,
+  "pruebas_mwh": 10989.0,
+  "pruebas_n": 25,
+  "construccion_mw": 3606.0,
+  "construccion_mwh": 15174.0,
+  "construccion_n": 31,
+  "construccion_usdmm": 3065.0,
+  "declarado_cne_mw": 849.0,
+  "ejecucion_total": 11222.0,
+  "seia_eval_mw": 2551.0,
+  "seia_eval_mwh": 14333.0,
+  "seia_eval_n": 13,
+  "aprobado_sin_construir_mw": 5823.0,
+  "aprobado_sin_construir_n": 30,
+  "horas_construccion": 4.207986688851913,
+  "usd_kwh": 201.99024647423224,
+  "usd_kw": 849.9722684414864
+ },
+ "inicio": {
+  "mes": "2025-10-01",
+  "operacion_mw": 1413.0,
+  "pruebas_mw": 907.0,
+  "construccion_mw": 4008.0,
+  "seia_eval_mw": 5719.0,
+  "horas_construccion": 4.480538922155689,
+  "usd_kwh": 222.24078405167614,
+  "usd_kw": 995.7584830339322
+ },
+ "nuevo_op_12m_mw": 2466.0,
+ "nuevo_op_12m_mwh": 11920.0
+}

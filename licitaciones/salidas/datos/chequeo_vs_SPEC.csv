@@ -1,0 +1,11 @@
+indicador,base_ET,SPEC_19nov26,comentario
+Energía 2013/03-2 (GWh/año),11955.0,11955.0,Igual
+Precio medio 2013/03-2 (US$/MWh),140.6,135.6,Calibrado a SPEC (L09)
+Energía 2015/01 vigente (GWh/año),11490.0,11490.0,Igual
+Precio medio 2015/01 (US$/MWh),70.9,66.4,Calibrado a SPEC (L09)
+Energía contratada 2027 (TWh),32.4,32.5,≈ (lectura de gráfico SPEC)
+Energía contratada 2034 (TWh),17.7,17.7,≈
+Demanda regulada 2040 (TWh),44.4,45.3,CNE IF 3.17A vs Bases 2026/01
+Precio medio cartera 2027 (US$/MWh),94.2,95.4,Ver escenarios
+BESS en operación oct-26 (MW),3880.0,3788.0,Reportes Ministerio vs CEN/Galilei
+BESS operación + pruebas oct-26 (MW),6767.0,6847.0,Reportes Ministerio vs CEN/Galilei

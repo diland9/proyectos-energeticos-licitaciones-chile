@@ -1,0 +1,252 @@
+proyecto_id,nombre,titular,region,comuna,tecnologia,mw,inversion_usdmm,etapa,cod_ultima,atraso_cod_meses,lat,lon,precision_geo
+P0116,Parque Solar Fotovoltaico Agnis*,PER LICANCABUR SPA,O'Higgins,Rancagua-Olivar,Solar,9.0,18.0,Aprobado SEIA,,,-34.12433583197884,-70.8164040721688,comuna
+P0117,Planta Solar Aguas Claras,Planta Solar Aguas Claras SpA,Metropolitana,Pudahuel,Solar,9.0,,Operación (desde oct-25),,,-33.41985104721035,-70.85911245003163,comuna
+P0118,Parque Fotovoltaico Los Álamos*,Energía Renovable Jade SpA,Los Ríos,La Unión,Solar,9.0,15.0,Aprobado SEIA,,,-40.17490331360763,-73.25730616242124,comuna
+P0119,Parque Fotovoltaico Alcázar Solar,Juan Solar SpA,Biobío,Los Ángeles,Solar,9.0,,Operación (desde oct-25),,,-37.41404405057962,-72.371048179511,comuna
+P0120,Parque Fotovoltaico Alcones,OPDE,O'Higgins,Marchihue,Solar,90.0,120.0,Pruebas,2026-06-01,3.0,-34.36425910797539,-71.64042319326333,comuna
+P0121,PMGD Alerce Gas,Innovación Energía S.A.,Los Lagos,Puerto Montt,Térmica,3.0,,Operación (desde oct-25),,,-41.51963348528764,-72.58522647756864,comuna
+P0122,Parque Fotovoltaico Algarrobal 200 MW,Grenergy,Atacama,Vallenar,Solar,200.0,220.0,Construcción,2027-01-01,0.0,-28.684272602204167,-70.85505251546493,comuna
+P0123,Parque Solar Alicanto*,PSF Alicanto Solar SpA,Valparaíso,Casablanca,Solar,70.0,125.0,Aprobado SEIA,,,-33.32682457040572,-71.36718036261489,comuna
+P0124,Parque Solar Alvarado*,IM2 Solar Chile SpA,Metropolitana,Colina,Solar,9.0,15.0,Aprobado SEIA,,,-33.14733948487041,-70.59279985175696,comuna
+P0125,Ampliación Parque Eólico Alto Baguales,Edelaysén,Aysén,Coyhaique,Eólica,15.0,30.0,Construcción,2026-11-01,5.0,-45.494958390036125,-71.81462743809892,comuna
+P0126,Ampliación Central de Generación a Gas Teno,Inersa,Maule,Teno,Térmica,10.0,6.0,Operación (desde oct-25),2026-03-01,4.0,-34.89844550924713,-70.9712512120666,comuna
+P0127,Ampliación Central Hidroeléctrica Dos Valles (Ex- Ampliación Minicentral Hidroeléctrica de pasada sector Río Damas),Hidroeléctrica Dos Valles SpA,O'Higgins,San Fernando,Minihidro,5.0,5.0,Pruebas,2026-04-01,5.0,-34.741901423848766,-70.5938453368325,comuna
+P0128,Ampliación y Modificaciones Parque Fotovoltaico Soles del Norte,Soles Del Norte SpA,Coquimbo,Ovalle,Solar,0.0,78.0,Ingresado a SEIA,,,-30.761462133671564,-71.54721290408712,comuna
+P0129,Ampliación Parque Fotovoltaico El Monte Solar,Callaqui de Verano SpA,Metropolitana,El Monte,Solar,6.0,,Operación (desde oct-25),,,-33.67509008922751,-71.03504762918094,comuna
+P0130,Ampliación Parque Fotovoltaico Ritoque Solar,Luz de Sol 5 SpA,Valparaíso,Quintero,Solar,120.0,70.0,Ingresado a SEIA,,,-32.84703410789544,-71.46744299434248,comuna
+P0131,"Ampliación Vida Útil Central Térmica Chacabuco, Sector El Salto Comuna de Aysén",Empresa Eléctrica de Aisén S.A.,Aysén,Aysén,Térmica,0.0,5.0,Ingresado a SEIA,,,-45.13673499563871,-73.95275536265585,comuna
+P0132,Andes III - Etapa 1,AES Andes,Antofagasta,Antofagasta,Solar,176.0,,Operación (desde oct-25),,,-24.22990723626135,-69.3242987342221,comuna
+P0133,Parque Fotovoltaico Andino Los Maitenes,ContourGlobal,O'Higgins,Marchihue,Solar,90.0,120.0,Construcción,2027-08-01,0.0,-34.36425910797539,-71.64042319326333,comuna
+P0136,Parque Fotovoltaico Antofagasta 1,Solar Antofagasta SpA.,Antofagasta,María Elena,Solar,430.0,593.0,Ingresado a SEIA,,,-22.081510278133763,-69.4196872893045,comuna
+P0137,Parque Solar Aris,Parque Solar Aris SpA,Ñuble,Bulnes,Solar,9.0,9.0,Construcción,2026-11-01,1.0,-36.79539921623253,-72.2872195454357,comuna
+P0139,Parque Solar Fotovoltaico Ballota,Manzanares Energía SpA,Maule,Longaví,Solar,6.0,,Operación (desde oct-25),,,-36.08311107607011,-71.54062160112758,comuna
+P0140,Parque Fotovoltaico Bastián Solar,CVE Proyecto Cincuenta y Ocho SpA,Región del Libertador General Bernardo O'Higgins,Rengo,Solar,125.0,90.0,Ingresado a SEIA,,,-34.444154844826066,-70.75686634151737,comuna
+P0141,Parque Fotovoltaico y Sistema BESS Chanqueahue*,GR Las Chinchillas SpA,O'Higgins,Rengo,Solar,150.0,227.0,Ingresado a SEIA,,,-34.444154844826066,-70.75686634151737,comuna
+P0142,Boix BI,Boix SpA,Maule,Cauquenes,Solar,3.0,,Operación (desde oct-25),,,-35.96632403384673,-72.31691119066441,comuna
+P0143,PS La Brújula,PS la Brújula SpA,Metropolitana,Alhué,Solar,3.0,,Operación (desde oct-25),,,-34.04555421306341,-71.08697226958783,comuna
+P0144,Parque Fotovoltaico Bruno Solar,CVE Proyecto Cuarenta y Cuatro SpA,Metropolitana,Lampa,Solar,9.0,13.0,Ingresado a SEIA,,,-33.26394572349766,-70.8634656782303,comuna
+P0145,Planta Fotovoltaica Buenaventura (Ex-Parque Fotovoltaico Pintados),GR Peumo SpA,Tarapacá,Pozo Almonte,Solar,9.0,14.0,Pruebas,2026-09-01,9.0,-20.769120607664963,-69.48936940186893,comuna
+P0146,Parque Fotovoltaico Bulnes,Parque Solar Aura SpA,Ñuble,Bulnes,Solar,9.0,11.0,Aprobado SEIA,,,-36.79539921623253,-72.2872195454357,comuna
+P0147,Planta Fotovoltaica Cabildo*,Energética Solar Cabildo SpA,Valparaíso,Cabildo,Solar,11.0,10.0,Ingresado a SEIA,,,-32.422584960984,-70.85727875025194,comuna
+P0148,Proyecto Fotovoltaico Cabimas,Fotovoltaica Arrayán SpA,Maule,San Clemente,Solar,9.0,,Pruebas,,,-35.77276008551905,-70.70797865130575,comuna
+P0149,Planta Solar Fotovoltaica Caimanes,Generadora Caimanes SpA,Coquimbo,Los Vilos,Solar,9.0,10.0,Pruebas,2026-04-01,4.0,-31.943280371440217,-71.24378457396807,comuna
+P0150,Calderaza Solar,Manzano Solar SpA,Atacama,Caldera,Solar,9.0,9.0,Construcción,2026-11-01,11.0,-27.233840193238656,-70.80527674964338,comuna
+P0151,Planta Fotovoltaica Caleu 9 MW,GR Piñol SpA,Valparaíso,Llay Llay,Solar,9.0,,Operación (desde oct-25),,,-32.89421470633307,-70.88437244946243,comuna
+P0152,Planta Solar El Cardonal*,Planta Solar El Cardonal SpA,Maule,San Javier,Solar,5.0,20.0,Aprobado SEIA,,,-35.637808070876375,-71.95271862923725,comuna
+P0153,Casa de Lata Solar,Tedlar Mercurio SpA,Ñuble,Chillán,Solar,0.0,,Operación (desde oct-25),,,-36.62139493146604,-72.28887880597712,comuna
+P0154,Proyecto Fotovoltaico La Sierra II,La Sierra SpA,Antofagasta,Sierra Gorda,Solar,0.1,12.0,Operación (desde oct-25),2026-01-01,0.0,-23.25237430664346,-69.3230596854825,comuna
+P0155,Planta Fotovoltaica Cayena*,Energetica Solar Cayena SpA,Atacama,Copiapó,Solar,7.0,10.0,Aprobado SEIA,,,-27.4245335670402,-69.85641966455981,comuna
+P0156,Parque solar fotovoltaico Ceibo,Energía Renovable Violeta SpA,Atacama,Vallenar,Solar,250.0,220.0,Aprobado SEIA,,,-28.684272602204167,-70.85505251546493,comuna
+P0157,Ceres Solar,CVE Treinta y Cinco SpA,Valparaíso,Cartagena,Solar,9.0,12.0,Operación (desde oct-25),2026-01-01,2.0,-33.529171321244746,-71.450399222837,comuna
+P0158,Proyecto Fotovoltaico Ceresuela,Ceresuela Solar SpA,Tarapacá,Huara,Solar,9.0,12.0,Construcción,2027-12-01,4.0,-19.56263358748749,-69.25858202390215,comuna
+P0159,Parque Fotovoltaico Cerrillos,Cerrillos SpA,Coquimbo,Coquimbo,Solar,9.0,,Pruebas,,,-30.228293241789235,-71.33030696387179,comuna
+P0160,Parque Fotovoltaico La Viña,La Viña Solar SpA,O'Higgins,Quinta de Tilcoco,Solar,3.0,,Operación (desde oct-25),,,-34.36541721308992,-70.99951058376014,comuna
+P0161,CH Los Lagos,Statkraft,Los Ríos - Los Lagos,Río Bueno - Puyehue,Hidro,49.0,173.0,Construcción,2027-06-01,12.0,-40.46281259812045,-72.60522179530285,comuna
+P0162,Planta fotovoltaica Chiloé,Miguel Solar SpA,Maule,Curicó,Solar,9.0,,Operación (desde oct-25),,,-35.22883569563319,-70.9046149292954,comuna
+P0163,Parque Solar Fotovoltaico Chungungo Solar,Chungungo Solar SpA,Antofagasta,Antofagasta,Solar,9.0,10.0,Construcción,2027-08-01,12.0,-24.22990723626135,-69.3242987342221,comuna
+P0164,Parque Fotovoltaico Ckoirama Solar*,CI GMF II La Negra ProjectCo SpA,Antofagasta,Antofagasta,Solar,300.0,500.0,Ingresado a SEIA,,,-24.22990723626135,-69.3242987342221,comuna
+P0165,Planta Fotovoltaica Ckontor,GR Toromiro SpA,Antofagasta,Antofagasta,Solar,9.0,12.0,Construcción,2027-05-01,10.0,-24.22990723626135,-69.3242987342221,comuna
+P0166,Parque Solar Fotovoltaico Codorniz,Codorniz SpA,Maule,Curepto,Solar,3.0,9.0,Construcción,2026-11-01,12.0,-35.15698463690763,-71.95818691093216,comuna
+P0167,Parque Fotovoltaico El Coipo Solar*,Mariquina Solar I SpA,Maule,Teno,Solar,120.0,183.0,Aprobado SEIA,,,-34.89844550924713,-70.9712512120666,comuna
+P0168,Parque Solar Collanco,Blue Solar Uno SpA,Maule,Constitución,Solar,1.0,,Operación (desde oct-25),,,-35.34688894697309,-72.22621150158668,comuna
+P0169,Parque fotovoltaico El colorado,ENERGIA RENOVABLE TOPACIO SPA,Maule,Molina-Río Claro,Solar,114.0,130.0,Ingresado a SEIA,,,-35.328970887002804,-70.7798981572652,comuna
+P0170,Parque Fotovoltaico con Capacidad de Almacenamiento Euclides*,Euclides SpA,Tarapacá,Pica-Pozo Almonte,Solar,9.0,17.0,Ingresado a SEIA,,,-20.422314298801822,-69.10777629731768,comuna
+P0171,Parque fotovoltaico con capacidad de almacenamiento Gaviota Solar*,Gaviota Solar SpA,Antofagasta,Antofagasta,Solar,9.0,28.0,Aprobado SEIA,,,-24.22990723626135,-69.3242987342221,comuna
+P0172,Parque Fotovoltaico con Capacidad de Almacenamiento Pampa Perdiz,Pampa Perdiz SpA,Tarapacá,Alto Hospicio,Solar,9.0,9.0,Aprobado SEIA,,,-20.1954219639232,-70.00880407458557,comuna
+P0173,Parque Fotovoltaico con capacidad de almacenamiento Valle de las Estrellas*,Valle de las Estrellas Solar SpA,Antofagasta,Calama,Solar,9.0,20.0,Aprobado SEIA,,,-22.10468236584987,-68.52155407115791,comuna
+P0174,Planta Solar Fotovoltaica con Almacenamiento de Energía Pradera Larga*,Parque Solar Casablanca SpA,Valparaíso,Casablanca-Algarrobo,Solar,100.0,105.0,Aprobado SEIA,,,-33.32682457040572,-71.36718036261489,comuna
+P0175,Proyecto Fotovoltaico Concorde,El Condor Solar SpA,Atacama,Chañaral,Solar,6.0,,Operación (desde oct-25),,,-26.426726179019564,-70.4385939536775,comuna
+P0176,PMG Conguillo (Ex-Planta Fotovoltaica Mirador),GR Conguillio SpA,Atacama,Copiapó,Solar,6.0,9.0,Pruebas,2026-04-01,4.0,-27.4245335670402,-69.85641966455981,comuna
+P0177,Conversión a gas natural y mejoras operacionales al Proyecto Central Térmica Andino del Complejo Termoeléctrico Mejillones,Engie Energía Chile S.A.,Antofagasta,Mejillones,Térmica,60.0,59.0,Ingresado a SEIA,,,-22.88960937576781,-70.1281254136069,comuna
+P0178,Parque Fotovoltaico y Almacenamiento Copiapó Energía Solar,Atlas,Atacama,Copiapó,Solar,330.0,300.0,Pruebas,2026-09-01,1.0,-27.4245335670402,-69.85641966455981,comuna
+P0179,CRCA Luna de Verano (Ex-Parque Solar Domeyko),Verano Energy,Atacama,Vallenar,Solar,82.0,90.0,Construcción,2026-11-01,2.0,-28.684272602204167,-70.85505251546493,comuna
+P0180,Parque Fotovoltaico Cristales,AES Andes,Antofagasta,Antofagasta,Solar,400.0,511.0,Pruebas,2026-07-01,1.0,-24.22990723626135,-69.3242987342221,comuna
+P0181,Parque Fotovoltaico Cristaria Solar,Cristaria Solar SpA,Atacama,Freirina,Solar,200.0,335.0,Aprobado SEIA,,,-28.73344113032291,-71.21066365608063,comuna
+P0182,Planta Fotovoltaica Alhué Solar,Energia Renovable Cuarzo SpA,Metropolitana,Alhué,Solar,3.0,,Operación (desde oct-25),,,-34.04555421306341,-71.08697226958783,comuna
+P0183,Parque Fotovoltaico Cumbres del Sol,Los Llanos Solar SpA,O'Higgins,Malloa-San Fernando,Solar,111.0,100.0,Ingresado a SEIA,,,-34.47418917070037,-70.8818341561594,comuna
+P0184,"Declaración de Impacto Ambiental: Modificación Proyecto Fotovoltaico de 3MW, SLK CB Nueve SpA",SLK CB Nueve SpA,Valparaíso,Putaendo,Solar,0.5,0.4,Ingresado a SEIA,,,-32.48272024845626,-70.56962143968983,comuna
+P0185,Central Diesel Chocalán,Aggreko Chile Limitada,Metropolitana,San Pedro,Térmica,3.0,1.0,Pruebas,2026-04-01,5.0,-33.92812649603842,-71.46440022933346,comuna
+P0186,PMGD Diésel Quetalmahue,Bepatagonia Generación S.A.,Los Lagos,Ancud,Térmica,3.0,,Operación (desde oct-25),,,-42.01618661892065,-73.81349827199774,comuna
+P0187,Parque Fotovoltaico Dinamo,Solar Ti Trece SpA,Metropolitana,María Pinto,Solar,3.0,,Operación (desde oct-25),,,-33.513504396041924,-71.19549016152787,comuna
+P0188,Parque Fotovoltaico Don Patricio*,Pacific Hydro Chile S.A,Metropolitana,Tiltil,Solar,525.0,368.0,Aprobado SEIA,,,-33.07651133272589,-70.88581993749206,comuna
+P0189,Parque Solar Fotovoltaico Don Renato,Fotovoltaica Don Renato SpA,Valparaíso,Cabildo,Solar,3.0,,Operación (desde oct-25),,,-32.422584960984,-70.85727875025194,comuna
+P0190,Parque Fotovoltaico Doña Berta,Parque Solar Doña Berta SpA,Valparaíso,Quillota,Solar,3.0,,Operación (desde oct-25),,,-32.90372483906965,-71.29678278320246,comuna
+P0191,PMG Parque Doña Camila (Ex-Parque Fotovoltaico Doña Carmen PMG),Parque Solar Doña Carmen SpA,Metropolitana,San Bernardo,Solar,9.0,10.0,Construcción,2026-11-01,7.0,-33.634557558315386,-70.68829838519423,comuna
+P0192,Central Doña Luzma,Aggreko,O'Higgins,Marchihue,Térmica,40.0,20.0,Construcción,2026-12-01,13.0,-34.36425910797539,-71.64042319326333,comuna
+P0193,Parque Fotovoltaico Doña Rubena,Enel Green Power Chile S.A.,Metropolitana,Tiltil,Solar,3.0,,Operación (desde oct-25),,,-33.07651133272589,-70.88581993749206,comuna
+P0194,PMGD Dreams Valdivia II,Empresas Lipigas S.A.,Los Ríos,Valdivia,Térmica,2.0,1.0,Construcción,2026-11-01,12.0,-39.862513014917546,-73.10847054021892,comuna
+P0195,Parque Solar Fotovoltaico Drux II,Nain Solar SpA,Maule,Curicó,Solar,9.0,,Operación (desde oct-25),,,-35.22883569563319,-70.9046149292954,comuna
+P0196,PMGD EA SF Pichilemu (Ex-Fotovoltaico Bandurrias),Enel Green Power Chile S.A.,O'Higgins,Marchihue,Solar,3.0,,Operación (desde oct-25),,,-34.36425910797539,-71.64042319326333,comuna
+P0197,Parque Fotovoltaico Elena 2*,GR Cabo de Hornos SpA,Antofagasta,María Elena,Solar,468.0,577.0,Aprobado SEIA,,,-22.081510278133763,-69.4196872893045,comuna
+P0198,Elvira (Ex PMGD Elvira 7b),Tedlar Mercurio SpA,Ñuble,Chillán,Solar,,5.0,Operación (desde oct-25),2025-12-01,1.0,-36.62139493146604,-72.28887880597712,comuna
+P0199,Energética Solar Las Nieves*,Energética Solar Las Nieves SpA,O'Higgins,Rengo,Solar,9.0,18.0,Aprobado SEIA,,,-34.444154844826066,-70.75686634151737,comuna
+P0200,Parque Eólico Antofagasta - Etapa 1,Repsol,Antofagasta,Taltal,Eólica,364.0,,Operación (desde oct-25),,,-25.30969936293636,-69.78658331054908,comuna
+P0201,Parque Eólico Camán - Etapa 1,Mainstream,Los Ríos,Los Lagos - Paillaco - Valdivia,Eólica,146.0,224.0,Construcción,2028-07-01,25.0,-39.848440921016525,-72.6158792094685,comuna
+P0202,Parque Eólico Cancura,Vientos de Renaico,Araucanía,Angol,Eólica,34.0,48.0,Pruebas,2026-08-01,4.0,-37.793931537974,-72.79736988394578,comuna
+P0203,Parque Eólico Chequenes (Ex-Parque Eólico Pemuco),Engie,Ñuble,Pemuco,Eólica,165.0,230.0,Pruebas,2026-04-01,0.0,-36.96573357094267,-72.18535294785259,comuna
+P0204,Parque Eólico Ckhúri (ex-Parque Eólico Ckani),Mainstream,Antofagasta,Calama,Eólica,107.0,,Operación (desde oct-25),,,-22.10468236584987,-68.52155407115791,comuna
+P0205,Parque eólico Coyanco*,Coyanco SpA,Biobío,Los Angeles-Laja,Eólica,248.0,370.0,Ingresado a SEIA,,,-37.41404405057962,-72.371048179511,comuna
+P0206,Parque Eólico Fénix,Parque Eólico Maqui SpA,Biobío,Negrete,Eólica,128.0,110.0,Aprobado SEIA,,,-37.59289782731297,-72.55961399430302,comuna
+P0207,Parque Eólico Las Fresias,Parque Eólico Las Fresias SpA,Ñuble - Biobío,Cabrero-Yungay,Eólico,310.0,500.0,Aprobado SEIA,,,-36.616690685570006,-71.92151101551929,region
+P0208,Parque Eólico Junquillos,Sociedad Colbún S.A.,Biobío,Mulchén,Eólica,473.0,570.0,Aprobado SEIA,,,-37.8712998416833,-72.08443974665784,comuna
+P0209,Parque Eólico Las Lilas,Parque Eólico Las Lilas SpA,Ñuble - Biobío,Los Angeles-Yungay-Tucapel- Quilleco,Eólica,240.0,510.0,Ingresado a SEIA,,,-36.616690685570006,-71.92151101551929,region
+P0210,Parque Eólico Mirador del Sur,Mirador del Sur SPA,Los Lagos,Los Muermos,Eólica,320.0,650.0,Ingresado a SEIA,,,-41.390890889422536,-73.56176127287112,comuna
+P0211,Parque Eólico Los Olmos (Capacidad Adicional),AES Andes,Biobío,Mulchén,Eólica,10.0,,Operación (desde oct-25),,,-37.8712998416833,-72.08443974665784,comuna
+P0212,Parque Eólico Pampa Fidelia - Etapa 1,Engie,Antofagasta,Taltal,Eólica,126.0,266.0,Pruebas,2026-05-01,1.0,-25.30969936293636,-69.78658331054908,comuna
+P0213,Parque Eólico Pampa Fidelia - Etapa 2,Engie,Antofagasta,Taltal,Eólica,180.0,379.0,Pruebas,2026-05-01,-3.0,-25.30969936293636,-69.78658331054908,comuna
+P0214,Parque Eólico El Parrón,Inversiones Bosquemar SpA,Maule,Villa Alegre-San Javier- Cauquenes,Eólica,184.0,280.0,Ingresado a SEIA,,,-35.69235692304528,-71.697317866239,comuna
+P0215,Parque Eólico Los Portones*,Engie Energía Chile S.A.,Los Lagos,Calbuco-Maullín,Eólica,149.0,250.0,Aprobado SEIA,,,-41.69324400279648,-73.19115978870856,comuna
+P0216,Parque Eólico El Rosal,Engie Energía Chile S.A.,Biobío,Los Angeles,Eólica,184.0,230.0,Aprobado SEIA,,,-37.41404405057962,-72.371048179511,comuna
+P0217,Parque Eólico San Matías - Etapa 2,Energía Eólica San Matias SpA,Biobío,Los Ángeles,Eólica,4.0,,Operación (desde oct-25),,,-37.41404405057962,-72.371048179511,comuna
+P0218,Parque Eólico Trumao*,wpd Trumao SpA,Los Lagos,Llanquihue-Frutillar,Eólica,320.0,700.0,Ingresado a SEIA,,,-41.23429147562814,-73.11266552915899,comuna
+P0219,Parque Eólico Tulipanes,Parque Eolico Tulipanes SpA,Ñuble-Biobío,Los Angeles-Cabrero-Yungay- Tucapel-Quilleco,Eólica,410.0,625.0,Ingresado a SEIA,,,-36.616690685570006,-71.92151101551929,region
+P0220,Parque Eólico Viena*,AustriaEnergy Chile Trece SpA,Los Lagos,San Pablo-Osorno,Eólica,120.0,150.0,Ingresado a SEIA,,,-40.42850523704188,-73.11132365391283,comuna
+P0221,Parque Eólico Viento Pacífico Verde,Vientos Pacífico Verde SpA,Maule,Constitución-Chanco,Eólica,154.0,150.0,Ingresado a SEIA,,,-35.34688894697309,-72.22621150158668,comuna
+P0222,ERNC Tarapacá,ERNC Loa SpA,Tarapacá - Antofagasta,Pozo Almonte-María Elena,Eólica - Solar,226.0,226.0,Aprobado SEIA,,,-20.769120607664963,-69.48936940186893,comuna
+P0223,Parque Fotovoltaico Aurora Solar,Zelestra Energy,Tarapacá,Pozo Almonte,Solar,187.0,150.0,Operación (desde oct-25),2026-07-01,0.0,-20.769120607664963,-69.48936940186893,comuna
+P0224,Parque Fotovoltaico Estepa Solar,Atlas,Antofagasta,María Elena,Solar,202.0,350.0,Operación (desde oct-25),2026-02-01,0.0,-22.081510278133763,-69.4196872893045,comuna
+P0225,PFV Los Eucaliptos (Ex-Los Sauces Solar),Los Sauces Solar I SpA,Araucanía,Los Sauces,Solar,3.0,,Operación (desde oct-25),,,-37.98926129850731,-72.78754695710013,comuna
+P0226,"Extensión vida útil Central Cardones, Almacenamiento BESS Copao y Subestación AIS*",Central Cardones S.A.,Región de Atacama,Copiapó,Térmica,0.0,125.0,Ingresado a SEIA,,,-27.4245335670402,-69.85641966455981,comuna
+P0227,"Extensión vida útil y mejoras operativas Unidad 3, Central Térmica Mejillones",Engie Energía Chile S.A.,Antofagasta,Mejillones,Térmica,0.0,13.0,Aprobado SEIA,,,-22.88960937576781,-70.1281254136069,comuna
+P0228,Proyecto Fotovoltaico Falcón,Energia Renovable Roble SpA,Metropolitana,María Pinto,Solar,3.0,,Operación (desde oct-25),,,-33.513504396041924,-71.19549016152787,comuna
+P0229,Planta Fotovoltaica El Faro*,Energética Solar El Faro SpA,Atacama,Copiapó,Solar,8.0,10.0,Ingresado a SEIA,,,-27.4245335670402,-69.85641966455981,comuna
+P0230,Parque Fotovoltaico Faro de Santa Elena,Fotovoltaica Faro III SpA,O'Higgins,Rancagua,Solar,9.0,,Pruebas,,,-34.12433583197884,-70.8164040721688,comuna
+P0231,Fase de cierre Central Termoeléctrica Bocamina Primera Unidad,Enel Generación Chile S.A,Biobío,Coronel,Térmica,0.0,12.0,Ingresado a SEIA,,,-37.00612097482743,-73.08085689054349,comuna
+P0232,Parque Solar Fénix,Fenix SpA,Metropolitana,Pudahuel,Solar,9.0,,Pruebas,,,-33.41985104721035,-70.85911245003163,comuna
+P0233,PMGD FV Jacarandá,Jacaranda SpA,Coquimbo,Combarbalá,Solar,3.0,3.0,Operación (desde oct-25),2026-02-01,3.0,-31.13420094670511,-70.98236616962892,comuna
+P0234,PMGD FV Salamanca (Ex-Parque Solar Salamanca Chalinga Bis),Marte Solar SpA,Coquimbo,Salamanca,Solar,3.0,,Pruebas,,,-31.90822186794242,-70.66478318764804,comuna
+P0235,Parque Fotovoltaico Gabriela Solar*,CVE Proyecto Treinta y Dos SpA.,Metropolitana,Maipú,Solar,9.0,11.0,Aprobado SEIA,,,-33.51604434686865,-70.8208042565585,comuna
+P0236,Parque Fotovoltaico Gabriela 220 MW,Grenergy,Antofagasta,Sierra Gorda,Solar,220.0,248.0,Operación (desde oct-25),2026-01-01,0.0,-23.25237430664346,-69.3230596854825,comuna
+P0237,Sistema de Generación Solar Fotovoltaica Loma Verde,KSR SEIS SpA,Valparaíso,Algarrobo,Solar,90.0,130.0,Ingresado a SEIA,,,-33.327363664230845,-71.58961945002724,comuna
+P0238,La Gloria,La Gloria S.A.,Maule,Parral,Otras ERNC,3.0,,Pruebas,,,-36.22384699099928,-71.76584585066426,comuna
+P0239,Proyecto Solar Fotovoltaico Guanay*,PSF Guanay SpA,Valparaíso,San Antonio,Solar,120.0,160.0,Aprobado SEIA,,,-33.67178925873009,-71.50844691736124,comuna
+P0240,Parque Solar Guindo Santo,Empresa Eléctrica Guindo Santo SpA,Ñuble,Yungay,Solar,9.0,,Operación (desde oct-25),,,-37.09751595963513,-71.9035142881121,comuna
+P0241,Parque Fotovoltaico Hanna,Hanna Solar SpA,Coquimbo,Ovalle,Solar,7.0,15.0,Ingresado a SEIA,,,-30.761462133671564,-71.54721290408712,comuna
+P0242,Hefesto Solar,CVE Proyecto Veintisiete SpA.,O'Higgins,Doñihue,Solar,9.0,10.0,Construcción,2026-11-01,4.0,-34.1989282693184,-70.90779452338475,comuna
+P0243,Parque Fotovoltaico Hemera,Bellavista Solar SpA,Maule,Río Claro-San Rafael,Solar,90.0,130.0,Aprobado SEIA,,,-35.295238788372515,-71.2566030377009,comuna
+P0244,Los Sauces Solar II,Los Sauces Solar II SpA,Araucanía,Los Sauces,Solar,3.0,,Operación (desde oct-25),,,-37.98926129850731,-72.78754695710013,comuna
+P0245,"Parque Híbrido Eólico, Solar y Almacenamiento de Energía Las Quintas (PHLQ)*",PLAN 8 Energía Infinita Ltda,Metropolitana-O'Higgins,Litueche-San Pedro,"Eólica, Solar",190.0,200.0,Ingresado a SEIA,,,-33.604486370331415,-70.60433321948867,region
+P0246,Parque Híbrido Pampas - Parte Solar,AES Andes,Antofagasta,Taltal,Solar,220.0,206.0,Construcción,2026-11-01,9.0,-25.30969936293636,-69.78658331054908,comuna
+P0247,Parque Híbrido Pampas - Parte Eólica,AES Andes,Antofagasta,Taltal,Eólica,128.0,384.0,Pruebas,2026-09-01,7.0,-25.30969936293636,-69.78658331054908,comuna
+P0248,Central Hidroeléctrica Rucalhue,CTG,Biobío,Quilaco,Hidro,90.0,350.0,Construcción,,,-37.98075167222576,-71.59560467412835,comuna
+P0249,Proyecto Fotovoltaico Hijuela 4,Enel Green Power Chile S.A.,Maule,Maule,Solar,3.0,,Operación (desde oct-25),,,-35.51609609089748,-71.69823869421447,comuna
+P0250,Planta Solar La Hornilla,La Hornilla SpA,Región del Libertador General Bernardo O'Higgins,Mostazal,Solar,152.0,120.0,Ingresado a SEIA,,,-33.948876272309406,-70.5975927030988,comuna
+P0251,Proyecto Solar Fotovoltaico Las Hortencias,Aurora Solar SpA,Maule,San Rafael,Solar,3.0,,Operación (desde oct-25),,,-35.29762027890198,-71.5036997948593,comuna
+P0252,Parque Fotovoltaico Hortensia Solar,CVE Proyecto Cuarenta y Ocho SpA.,Metropolitana,Maipú,Solar,9.0,11.0,Aprobado SEIA,,,-33.51604434686865,-70.8208042565585,comuna
+P0253,HP Rucacura,Duqueco SpA,Biobío,Santa Bárbara,Minihidro,3.0,5.0,Construcción,2026-11-01,3.0,-37.6283124690177,-71.80715380977257,comuna
+P0254,Central Los Huemules,Innovación Energía S.A.,Aysén,Coyhaique,Térmica,3.0,1.0,Construcción,2026-11-01,0.0,-45.494958390036125,-71.81462743809892,comuna
+P0255,Parque Fotovoltaico Inambú,Wpd Inambú SpA,Región del Biobío,Los Angeles,Solar,21.0,50.0,Ingresado a SEIA,,,-37.41404405057962,-72.371048179511,comuna
+P0256,Instalación de 3 Aerogeneradores Purranque 2,Windkraft Purranque 2 SPA,Los Lagos,Purranque,Eólica,9.0,17.0,Construcción,2027-02-01,0.0,-40.94043420893247,-73.41572104150592,comuna
+P0257,Parque Fotovoltaico Kaban,Kaban Energy SpA,O'Higgins,Codegua,Solar,9.0,9.0,Aprobado SEIA,,,-34.035407386221216,-70.44444165273927,comuna
+P0258,PMG Kankar (Ex-Parque Fotovoltaico Caliche),Solar Ti Veintitrés SpA,Antofagasta,María Elena,Solar,9.0,12.0,Construcción,2027-09-01,12.0,-22.081510278133763,-69.4196872893045,comuna
+P0259,Proyecto Solar Fotovoltaico Lampa,Proyecto Solar Fotovoltaico Lampa SpA,Metropolitana,Lampa,Solar,108.0,108.0,Aprobado SEIA,,,-33.26394572349766,-70.8634656782303,comuna
+P0260,Planta Fotovoltaica Laurel,Energetica Solar Laurel SpA,Valparaíso,Cabildo,Solar,7.0,10.0,Ingresado a SEIA,,,-32.422584960984,-70.85727875025194,comuna
+P0262,Parque Fotovoltaico Libélula,Engie,Metropolitana,Colina,Solar,147.0,140.0,Operación (desde oct-25),2026-07-01,4.0,-33.14733948487041,-70.59279985175696,comuna
+P0264,PMGD PFV Licura (Ex-Las Golondrinas Solar (LGS)),Solar Las Golondrinas SpA,Biobío,Mulchén,Solar,3.0,,Operación (desde oct-25),,,-37.8712998416833,-72.08443974665784,comuna
+P0265,Parque Fotovoltaico Limachino III,PFV Limachino III SpA,Valparaíso,Limache,Solar,7.0,15.0,Aprobado SEIA,,,-33.04068200876127,-71.2361207761525,comuna
+P0266,Parque Fotovoltaico Lince Solar,Orion Solar SpA,Antofagasta,Antofagasta,Solar,9.0,12.0,Operación (desde oct-25),2025-12-01,0.0,-24.22990723626135,-69.3242987342221,comuna
+P0267,Parque Fotovoltaico y Línea de Transmisión Colachi,PV Volcán Colachi SPA,Metropolitana,Colina-Tiltil,Solar,136.0,145.0,Aprobado SEIA,,,-33.14733948487041,-70.59279985175696,comuna
+P0268,"Parque Fotovoltaico, de almacenamiento y línea de Transmisión Copao, Diego de Almagro*",Copao Energía SpA,Atacama,Diego de Almagro,Solar,351.0,289.0,Ingresado a SEIA,,,-26.11833658378262,-69.18620694862152,comuna
+P0269,Parque Fotovoltaico y Línea de Transmisión para el Abastecimiento de Instalaciones SQM*,SQM S.A.,Antofagasta,María Elena,Solar,77.0,111.0,Aprobado SEIA,,,-22.081510278133763,-69.4196872893045,comuna
+P0270,Parque Fotovoltaico y Línea de Transmisión para el abastecimiento de instalaciones SQM en la Región de Tarapacá*,SQM S.A.,Tarapacá,Pozo Almonte,Solar,77.0,111.0,Ingresado a SEIA,,,-20.769120607664963,-69.48936940186893,comuna
+P0271,Parque Fotovoltaico Lirios de Chumaquito,Lirios de Chumaquito SpA,O'Higgins,Requínoa,Solar,2.0,,Operación (desde oct-25),,,-34.365484505389475,-70.6134352614951,comuna
+P0272,Proyecto Parque Fotovoltaico Llancay,Solar TI Treinta y Cuatro SpA,Metropolitana,San Pedro,Solar,9.0,,Pruebas,,,-33.92812649603842,-71.46440022933346,comuna
+P0273,Parque Fotovoltaico Llanos de Marañón*,Parque Solar Llanos de Marañón SpA......,Atacama,Vallenar-Freirina,Solar,432.0,372.0,Aprobado SEIA,,,-28.684272602204167,-70.85505251546493,comuna
+P0274,Planta Fotovoltaica Lolol,CLD Generacion 1 SpA,O'Higgins,Lolol,Solar,70.0,77.0,Aprobado SEIA,,,-34.77649066308484,-71.64135799220415,comuna
+P0275,PFV Loma Los Colorados,KDM Energía S.A.,Metropolitana,Tiltil,Solar,0.8,,Pruebas,,,-33.07651133272589,-70.88581993749206,comuna
+P0276,Planta Fotovoltaica Longotoma*,CLD Generación 8 SpA,Valparaíso,La Ligua,Solar,6.0,13.0,Ingresado a SEIA,,,-32.373711160089066,-71.26470849236695,comuna
+P0277,PFV Lota II (Ex-Parque Fotovoltaico Cousiño),Tedlar Marte SpA,Metropolitana,Buin - Paine,Solar,2.0,3.0,Operación (desde oct-25),2026-05-01,1.0,-33.73825989660499,-70.71619729180011,comuna
+P0278,Lúcumo,Lúcumo SpA,Maule,Linares,Solar,3.0,3.0,Construcción,2026-11-01,12.0,-35.963163213155326,-71.29568582935067,comuna
+P0279,PMGD PFV Lumilla (Ex-Planta Fotovoltaica Pangui),GR Lumilla SpA,Antofagasta,Calama,Solar,9.0,,Operación (desde oct-25),,,-22.10468236584987,-68.52155407115791,comuna
+P0280,Parque Solar Fotovoltaico Los Maitenes,Orion Power SpA,Metropolitana,Pirque,Solar,6.0,,Pruebas,,,-33.71548840008558,-70.51257242146356,comuna
+P0281,Parque Fotovoltaico y de Almacenamiento de Energía Mediante el Uso de Baterías (BESS) Versalles II - Sector Chilicauquen*,Ventana del Sol SpA,Valparaíso,Puchuncaví,Solar,110.0,110.0,Ingresado a SEIA,,,-32.74376307573226,-71.40233281143936,comuna
+P0282,Mejora y Optimización Energética Piscicultura Pre Engorda,Salmones Humboldt Spa.,Los Lagos,Calbuco,Térmica,6.0,3.0,Aprobado SEIA,,,-41.69324400279648,-73.19115978870856,comuna
+P0283,Planta Fotovoltaica Las Mellizas*,Las Mellizas Generación SpA.,Ñuble,Pemuco,Solar,173.0,400.0,Aprobado SEIA,,,-36.96573357094267,-72.18535294785259,comuna
+P0284,PMGD Las Mercedes 01,Aggreko Chile Limitada,Valparaíso,Valparaíso,Térmica,3.0,1.0,Construcción,2026-11-01,12.0,-33.11569852862769,-71.60806088016614,comuna
+P0285,Minicentral Hidroeléctrica La Confianza,Hidroconfianza SpA,Biobío,Quilleco,Minihidro,3.0,,Pruebas,,,-37.40325958990103,-71.85734863191762,comuna
+P0286,Minicentral Hidroelectrica Las Nieves,Hidroeléctrica Las Nieves SpA,Araucanía,Melipeuco,Minihidro,7.0,,Operación (desde oct-25),,,-38.8129991034338,-71.60002923816613,comuna
+P0287,Proyecto Minicentral Hidroeléctrica de Pasada Don Eugenio,Hidroeléctrica Azufre SpA,O'Higgins,San Fernando,Minihidro,3.0,,Operación (desde oct-25),,,-34.741901423848766,-70.5938453368325,comuna
+P0288,Modernización Ampliación Planta Arauco - MAPA,Arauco,Biobío,Arauco,Otras ERNC,166.0,,Operación (desde oct-25),,,-37.30167107633072,-73.38473345106013,comuna
+P0289,Modificación de Línea de Transmisión Eléctrica Proyecto Quinquimo Solar,Quinquimo Solar SpA,Valparaíso,Papudo,Solar,0.0,0.0,Aprobado SEIA,,,-32.478142477202034,-71.3676079533309,comuna
+P0290,Modificación Parque Fotovoltaico Lucía Solar,CVE Proyecto Treinta y Cuatro SPA,Metropolitana,Tiltil,Solar,0.0,10.0,Aprobado SEIA,,,-33.07651133272589,-70.88581993749206,comuna
+P0291,"Modificación Parques Eólicos Cardonal, Manantiales y Los Cerrillos",Statkraft eólico S.A.,O'Higgins,Litueche,Eólica,10.0,14.0,Ingresado a SEIA,,,-34.10425478113191,-71.69806762138772,comuna
+P0292,Modificación Sistema de Transmisión Parque Híbrido Amolanas*,Pacific Hydro Chile S.A,Coquimbo,Ovalle,Solar,0.0,2.0,Ingresado a SEIA,,,-30.761462133671564,-71.54721290408712,comuna
+P0293,Modificación de Trazado y Tensión de la Línea Eléctrica y Subestación Elevadora del Proyecto Parque Fotovoltaico Andino Occidente II,Parque Fotovoltaico Andino Occidente II SpA,O'Higgins,Marchihue,Solar,0.0,32.0,Ingresado a SEIA,,,-34.36425910797539,-71.64042319326333,comuna
+P0294,Modificación Planta Solar Fotovoltaica Tres Cruces,Sonnedix Chile Holding SpA,Atacama,Chañaral-Diego de Almagro,Solar,0.0,65.0,Ingresado a SEIA,,,-26.426726179019564,-70.4385939536775,comuna
+P0295,Parque Fotovoltaico Monte Águila,Grenergy,Biobío,Cabrero,Solar,240.0,264.0,Construcción,2027-03-01,0.0,-37.06212936753866,-72.3629578016227,comuna
+P0296,Planta Solar Monte Patria III,CLD Generación 5 SpA,Coquimbo,Monte Patria,Solar,6.0,13.0,Ingresado a SEIA,,,-30.898221734891,-70.70161775598503,comuna
+P0297,PFV Mora (Ex-Planta Solar Boldo),Enel Green Power Chile S.A.,Metropolitana,San Pedro,Solar,3.0,,Operación (desde oct-25),,,-33.92812649603842,-71.46440022933346,comuna
+P0298,Parque Solar Mulchén Santa Bárbara 1,Tierra Solar SpA,Biobío,Mulchén,Solar,9.0,12.0,Construcción,2026-11-01,6.0,-37.8712998416833,-72.08443974665784,comuna
+P0299,NI Parque Solar Los Naranjos (Ex-Parque Solar Ciprés),Empresa Eléctrica Ciprés SpA,Ñuble,Yungay,Solar,9.0,11.0,Operación (desde oct-25),,,-37.09751595963513,-71.9035142881121,comuna
+P0300,Central Navarino,Innovación Energía S.A.,Magallanes,Cabo de Hornos (ex Navarino),Térmica,1.0,1.0,Construcción,2026-11-01,12.0,-54.67291023349073,-70.27733019521862,comuna
+P0301,Parque Fotovoltaico Neutrón,Parque Solar Neutrón SpA,Biobío,Mulchén,Solar,9.0,13.0,Ingresado a SEIA,,,-37.8712998416833,-72.08443974665784,comuna
+P0302,Central Ñuble de Pasada (Hidroñuble),Eléctrica Puntilla,Ñuble,San Fabián,Hidro,136.0,504.0,Construcción,2029-10-01,3.0,-36.64938660174548,-71.21648592039915,comuna
+P0303,Nueva Central Solar Fotovoltaica Lo Conty,Maui Solar SpA,O'Higgins,Coinco,Solar,8.0,,Operación (desde oct-25),,,-34.270985825525486,-70.95609578974525,comuna
+P0304,Parque Fotovoltaico Observatorio del Verano,Verano Energy,O'Higgins,Marchihue,Solar,120.0,166.0,Construcción,2027-09-01,0.0,-34.36425910797539,-71.64042319326333,comuna
+P0305,Planta Solar La Pampina,Generadora Metropolitana,Antofagasta,María Elena,Solar,159.0,140.0,Construcción,2027-03-01,0.0,-22.081510278133763,-69.4196872893045,comuna
+P0306,"Parque Fotovoltaico y sistema de almacenamiento de energía para el suministro eléctrico a los telescopios SOAR, Gemini Sur, Rubin y sus Instalaciones de Soporte en Cerro Pachón*",The Association of Universities for Research in Astronomy Inc.,Coquimbo,Vicuña-Río Hurtado,Solar,5.0,10.0,Aprobado SEIA,,,-29.87757608226333,-70.43634922280592,comuna
+P0307,Planta fotovoltaica Parral*,CLD Generación 7 SPA,Maule,Parral,Solar,7.0,14.0,Aprobado SEIA,,,-36.22384699099928,-71.76584585066426,comuna
+P0308,Parque Fotovoltaico Parronal,Sol del Sur 8 SpA,Araucanía,Renaico,Solar,9.0,9.0,Construcción,2027-01-01,10.0,-37.72216379012292,-72.57550573233786,comuna
+P0309,Parque Las Penitas (Ex-Parque Fotovoltaico La Pena),La Pena Solar SpA,Valparaíso,Nogales,Solar,9.0,,Operación (desde oct-25),,,-32.701960975605004,-71.16048426563214,comuna
+P0310,Planta Fotovoltaica Perico,CLD Generacion 3 SpA,Coquimbo,Punitaqui,Solar,6.0,13.0,Aprobado SEIA,,,-30.94402655436095,-71.37669503494119,comuna
+P0311,Planta Solar Los Pétalos,Planta Solar Los Pétalos SpA,Metropolitana,San Bernardo,Solar,9.0,10.0,Construcción,2026-11-01,3.0,-33.634557558315386,-70.68829838519423,comuna
+P0312,Parque Solar Peumo,Empresa Eléctrica Peumo SpA,Ñuble,Yungay,Solar,9.0,,Operación (desde oct-25),,,-37.09751595963513,-71.9035142881121,comuna
+P0313,Parque Fotovoltaico Pillancó*,Pillanco SpA,Biobío,Los Angeles-Cabrero,Solar,197.0,236.0,Aprobado SEIA,,,-37.41404405057962,-72.371048179511,comuna
+P0314,Parque Fotovoltaico Pimpollo*,PFV Pimpollo SpA,Atacama,Copiapó,Solar,9.0,43.0,Aprobado SEIA,,,-27.4245335670402,-69.85641966455981,comuna
+P0315,Parque Solar Pirincho,CVE Proyecto Veintiocho SpA,Metropolitana,Paine,Solar,3.0,,Operación (desde oct-25),,,-33.86932675950517,-70.74236749433913,comuna
+P0316,Parque Fotovoltaico El Pitotoy*,PFV El Pitotoy SpA,Atacama,Copiapó,Solar,100.0,136.0,Ingresado a SEIA,,,-27.4245335670402,-69.85641966455981,comuna
+P0317,Parque Fotovoltaico Planchón,Grenergy,Maule,Teno,Solar,75.0,125.0,Construcción,2026-12-01,0.0,-34.89844550924713,-70.9712512120666,comuna
+P0318,Parque Solar Platero*,Platero Spa,Metropolitana,Pirque,Solar,7.0,15.0,Aprobado SEIA,,,-33.71548840008558,-70.51257242146356,comuna
+P0319,Porota Solar,Porota Solar SpA,Valparaíso,Quillota,Solar,6.0,,Operación (desde oct-25),,,-32.90372483906965,-71.29678278320246,comuna
+P0320,Parque Fotovoltaico El Prado*,Fotovoltaica Galleguillos SpA,Maule,Maule,Solar,9.0,11.0,Aprobado SEIA,,,-35.51609609089748,-71.69823869421447,comuna
+P0321,PRP Melipulli,Llonquen Energias SpA,Los Lagos,Puerto Montt,Térmica,9.0,,Operación (desde oct-25),,,-41.51963348528764,-72.58522647756864,comuna
+P0322,PSF Maule X,Tielmes Energía SpA,Maule,Maule,Solar,8.0,10.0,Operación (desde oct-25),2025-12-01,1.0,-35.51609609089748,-71.69823869421447,comuna
+P0323,PMGD PFV Puig Sunlight (Ex-Parque Fotovoltaico Malloa Solar),Malloa Solar SpA,O'Higgins,Malloa,Solar,6.0,,Operación (desde oct-25),,,-34.47418917070037,-70.8818341561594,comuna
+P0324,Parque Solar Fotovoltaico y de Almacenamiento de Energía Puile,PSF BESS Puile SpA,Región de Los Ríos,Mariquina,Solar,9.0,20.0,Ingresado a SEIA,,,-39.49151721372915,-73.04520850301576,comuna
+P0325,PMGD Quilapilán,Espinos S.A.,O'Higgins,San Fernando,Solar,3.0,,Operación (desde oct-25),,,-34.741901423848766,-70.5938453368325,comuna
+P0326,Parque Solar Fotovoltaico Quebrada del Sol,Quebrada del Sol SpA,Antofagasta,Sierra Gorda,Solar,9.0,10.0,Construcción,2027-08-01,12.0,-23.25237430664346,-69.3230596854825,comuna
+P0327,Parque Fotovoltaico Queltehue*,Queltehue SpA,Metropolitana,Padre Hurtado,Solar,9.0,12.0,Aprobado SEIA,,,-33.55454987579787,-70.86749612299153,comuna
+P0328,Parque Solar Fotovoltaico Los Quilos,PSF Los Quilos SpA,O'Higgins,Rancagua,Solar,9.0,,Pruebas,,,-34.12433583197884,-70.8164040721688,comuna
+P0329,Proyecto fotovoltaico Quilvo,Nicolas Solar SpA,Maule,Romeral,Solar,9.0,,Operación (desde oct-25),,,-35.07960520200329,-70.69167794829009,comuna
+P0330,Parque Fotovoltaico Ramaditas*,Ramaditas Solar SpA,Tarapacá,Pozo Almonte,Solar,360.0,550.0,Aprobado SEIA,,,-20.769120607664963,-69.48936940186893,comuna
+P0331,Parque Fotovoltaico Ramirez del Verano,Poike del Verano SpA,Coquimbo,Ovalle,Solar,3.0,,Operación (desde oct-25),,,-30.761462133671564,-71.54721290408712,comuna
+P0332,PMGD PFV Rangui Solar Norte (Ex-Ranguil I),Ranguil SpA,O'Higgins,Lolol,Solar,3.0,,Operación (desde oct-25),,,-34.77649066308484,-71.64135799220415,comuna
+P0333,Parque Solar Raulí,Empresa Eléctrica Raulí SpA,Ñuble,Yungay,Solar,7.0,,Operación (desde oct-25),,,-37.09751595963513,-71.9035142881121,comuna
+P0334,"Rehabilitación y Ampliación de Mini central Hidroeléctrica de Pasada Los Maquis de 1 MW, dentro de la Zona de Interés Turístico Chelenko, en la Localidad de Puerto Guadal",Empresa Eléctrica de Aisén S.A.,Aysén,Chile Chico,Minihidro,1.0,12.0,Aprobado SEIA,,,-46.76782998780425,-72.60191686737504,comuna
+P0335,Parque Fotovoltaico El Retiro*,Austriaenergy Chile Once SpA,Maule,San Clemente-Pelarco,Solar,242.0,272.0,Ingresado a SEIA,,,-35.77276008551905,-70.70797865130575,comuna
+P0336,Parque Fotovoltaico El Roble Norte*,Energía Renovable Opalo SpA,Los Lagos,Puerto Varas,Solar,9.0,15.0,Aprobado SEIA,,,-41.131373648794536,-72.34152458407098,comuna
+P0337,Parque Fotovoltaico Estancilla,Fotovoltaica Estancilla SpA,Valparaíso,Puchuncaví,Solar,3.0,,Operación (desde oct-25),,,-32.74376307573226,-71.40233281143936,comuna
+P0338,Parque Fotovoltaico la Rosa de Sharon,La Rosa de Sharon SpA,Metropolitana,María Pinto,Solar,6.0,,Operación (desde oct-25),,,-33.513504396041924,-71.19549016152787,comuna
+P0339,Parque Fotovoltaico Salamanca,Maite Solar SpA,Maule,Talca,Solar,0.3,,Operación (desde oct-25),,,-35.430733254484444,-71.60374509792398,comuna
+P0340,Parque Fotovoltaico San Bernardo PMGD,Parque Solar Convento SpA,Ñuble,Chillán,Solar,9.0,11.0,Construcción,2026-11-01,6.0,-36.62139493146604,-72.28887880597712,comuna
+P0341,Parque Solar Fotovoltaico San Francisco,San Francisco SpA,Atacama,Copiapó,Solar,9.0,10.0,Construcción,2027-08-01,12.0,-27.4245335670402,-69.85641966455981,comuna
+P0342,Proyecto Planta Solar San Juan,Planta Solar San Juan SpA,Ñuble,Chillán,Solar,9.0,10.0,Construcción,2026-11-01,3.0,-36.62139493146604,-72.28887880597712,comuna
+P0343,Parque Solar Fotovoltaico San Marcos,Solarpack Chile Limitada,Arica y Parinacota,Arica,Solar,3.0,3.0,Construcción,2027-01-01,12.0,-18.477168730847072,-69.99146934668269,comuna
+P0344,Parque Solar Fotovoltaico San Ramón,PSF San Ramon SpA,O'Higgins,Rancagua,Solar,9.0,,Pruebas,,,-34.12433583197884,-70.8164040721688,comuna
+P0345,Parque Fotovoltaico Sand del Verano,Copahue de Verano SpA,Metropolitana,Melipilla,Solar,9.0,,Operación (desde oct-25),,,-33.744350445014675,-71.2344778174572,comuna
+P0346,Planta Fotovoltaica Santa Carolina*,CLD GENERACION 9 SPA,Región Metropolitana de Santiago,Lampa,Solar,9.0,24.0,Ingresado a SEIA,,,-33.26394572349766,-70.8634656782303,comuna
+P0347,Santa Eugenia,Santa Eugenia SpA,Araucanía,Los Sauces,Solar,3.0,3.0,Pruebas,2026-04-01,1.0,-37.98926129850731,-72.78754695710013,comuna
+P0348,Parque Fotovoltaico Semillero*,PFV Semillero SpA,Tarapacá,Pozo Almonte,Solar,57.0,136.0,Ingresado a SEIA,,,-20.769120607664963,-69.48936940186893,comuna
+P0349,PMG Sierra Grossa (Ex Santa Barbara),Santa Bárbara SpA,Ñuble,Ninhue,Solar,9.0,10.0,Construcción,2026-11-01,9.0,-36.35489782976519,-72.40607523308245,comuna
+P0350,Central Fotovoltaica Sol de Oro*,Solarig Development Chile SpA,Coquimbo,Andacollo,Solar,9.0,29.4,Aprobado SEIA,,,-30.25851505230105,-71.05509707159196,comuna
+P0351,Central Fotovoltaica Sol de La Virgen*,Solarig Development Chile SpA,Coquimbo,Andacollo,Solar,6.0,27.0,Aprobado SEIA,,,-30.25851505230105,-71.05509707159196,comuna
+P0352,Parque Fotovoltaico Las Tacas 2,Las Tacas II SpA,Coquimbo,Coquimbo,Solar,3.0,,Operación (desde oct-25),,,-30.228293241789235,-71.33030696387179,comuna
+P0353,Parque Solar Fotovoltaico Tarapacá (Ex-Parque Solar Fotovoltaico Tirana Oeste - Etapa 1),FRV,Tarapacá,Pozo Almonte,Solar,168.0,152.0,Construcción,2027-03-01,0.0,-20.769120607664963,-69.48936940186893,comuna
+P0354,Parque Fotovoltaico El Tepual Norte*,Energía Renovable Platino SpA,Los Lagos,Puerto Varas,Solar,9.0,15.0,Aprobado SEIA,,,-41.131373648794536,-72.34152458407098,comuna
+P0355,Central Térmica de Respaldo y Parque Fotovoltaico Lipingue,Electrica Lambda Limitada,Los Ríos,Los Lagos,"Solar, Térmica",9.0,2.0,Aprobado SEIA,,,-39.848440921016525,-72.6158792094685,comuna
+P0356,"Proyecto Fotovoltaico PMGD ""Los Toldos""",Los Toldos SpA,Araucanía,Los Sauces,Solar,3.0,3.0,Pruebas,2026-07-01,4.0,-37.98926129850731,-72.78754695710013,comuna
+P0357,NI PMG Toledo (Ex-Planta Fotovoltaica Travesía),GR Nahuelbuta SpA,Atacama,Copiapó,Solar,9.0,10.0,Pruebas,2026-04-01,4.0,-27.4245335670402,-69.85641966455981,comuna
+P0358,Planta Fotovoltaica Tomillo,Energética Solar Tomillo SpA,Metropolitana,Colina,Solar,7.0,10.0,Ingresado a SEIA,,,-33.14733948487041,-70.59279985175696,comuna
+P0359,Parque Fotovoltaico Tutuvén,Parque Solar Tangua SpA,Maule,Cauquenes,Solar,9.0,,Operación (desde oct-25),,,-35.96632403384673,-72.31691119066441,comuna
+P0360,PMGD PFV UTFSM Vitacura,MGM Innova Capital Chile SpA,Metropolitana,Vitacura,Solar,0.1,,Pruebas,,,-33.38507684423202,-70.57397265751892,comuna
+P0361,Parque Fotovoltaico Valle Alegre,Fotovoltaica Valle Alegre SpA,Valparaíso,Quintero,Solar,3.0,,Operación (desde oct-25),,,-32.84703410789544,-71.46744299434248,comuna
+P0362,Proyecto Parque Fotovoltaico La Verdiona,Central Eléctrica El Peumo SpA,Región de Coquimbo,Ovalle,Solar,70.0,88.0,Ingresado a SEIA,,,-30.761462133671564,-71.54721290408712,comuna
+P0363,Parque Fotovoltaico Víctor Jara,ContourGlobal,Tarapacá,Pozo Almonte,Solar,200.0,,Operación (desde oct-25),,,-20.769120607664963,-69.48936940186893,comuna
+P0364,Parque Solar Villa,Solar TI Veinticuatro SpA,Metropolitana,San Pedro,Solar,5.0,,Operación (desde oct-25),,,-33.92812649603842,-71.46440022933346,comuna
+P0365,Parque Solar Fotovoltaico Las Violetas,PSF Las Violetas SpA,Metropolitana,Padre Hurtado,Solar,4.0,20.0,Pruebas,2026-04-01,4.0,-33.55454987579787,-70.86749612299153,comuna
+P0366,Parque Fotovoltaico Volcán Chascón*,Volcán Chascón SpA,Metropolitana,Lampa,Solar,90.0,155.0,Aprobado SEIA,,,-33.26394572349766,-70.8634656782303,comuna
+P0367,Parque Solar Fotovoltaico Vulcano*,PER Cerro Mohai SpA,O'Higgins,Rancagua-Olivar,Solar,9.0,18.0,Aprobado SEIA,,,-34.12433583197884,-70.8164040721688,comuna
+P0368,Planta Fotovoltaica Waraira,Waraira SpA,O'Higgins,Marchihue,Solar,3.0,,Operación (desde oct-25),,,-34.36425910797539,-71.64042319326333,comuna
+P0369,Parque Fotovoltaico Yal*,PFV Yal SpA,Arica y Parinacota,Arica,Solar,9.0,68.0,Aprobado SEIA,,,-18.477168730847072,-69.99146934668269,comuna
+P0370,Yungay II Trilaleo (Ex-Parque Fotovoltaico Trilaleo),MVC Solar 17 SpA,Ñuble,Yungay,Solar,9.0,,Operación (desde oct-25),,,-37.09751595963513,-71.9035142881121,comuna
+P0371,Parque Solar Dos Pinos,Zelble SpA,Coquimbo,Vicuña,Solar,3.0,3.0,Construcción,2026-11-01,9.0,-29.87757608226333,-70.43634922280592,comuna

@@ -1,0 +1,10 @@
+id,decision,justificacion
+L01,Fila de ITD sin suministrador en 2013/03-2 BS3 y 2008/01 (tipo de bloque 'BBE-CL') se asigna a E-CL (hoy Engie).,El sufijo E-CL del tipo de bloque y la hoja Contratos Ley 20.018 (Empresa Gx = E-CL) lo identifican; DF confirma 5.040 GWh de Engie a 2032.
+L02,2025/02 se modela solo en 2026 (1.470 GWh).,"Con esa hipótesis la serie reconstruida cuadra con la Tabla 4.2.B del IF en todos los años 2026-2045 (residuo constante ~116 GWh, contratos menores/pre-ley). La hoja del Excel muestra la cifra en la columna 2027, que no cuadra."
+L03,Bloques 2013/03-2: energías adjudicadas reales (335/620/6.000/5.000) y fin a 15 años (2030/2031/2032/2033).,"La hoja 'Contratos Ley 20.018' muestra 11.955 GWh constantes y escalones en 2031, 2032, 2033 y 0 en 2034, igual a esos fines."
+L04,2023/01: fin 2046 y 2047 (20 años).,"La Tabla 4.2.A deja ~3.440 GWh vigentes en 2044-2045, que solo pueden ser 2023/01. La fecha exacta de término no está en los documentos: revisar bases."
+L05,2021/01 y 2022/01 se consideran con 0 GWh vigentes.,Criterio CNE en IF §4: términos anticipados o incumplimiento (Sonnedix en arbitraje).
+L06,Precio representativo de bloque = promedio simple de PNELP ITD jul-26 de sus suministradores.,"No hay energía por suministrador en los archivos (está en 'Modelo PNP.xlsm', hoja Despacho contratos). Es una aproximación; con ese archivo se pondera exacto."
+L07,PNELP de ITD extraído por lectura web del PDF (cne.cl bloquea descarga directa en este entorno).,Verificar cifras contra el PDF ITD PNP jul-2026 Tabla 3 antes de publicar; las de la muestra coinciden con las revisadas antes.
+L09,"Precios de bloque 2013/03-2 y 2015/01 escalados para reproducir los promedios ponderados por energía de SPEC (135,6 y 66,4 US$/MWh).","SPEC pondera con energía por contrato (CNE 2S-2026); mi promedio simple daba 140,6 y 70,9. Factor 0,964 y 0,937."
+L08,"No se usa la cifra 'precio medio contratos 92,3 US$/MWh' de un análisis anterior.",No encontré su fuente en los documentos entregados; se reemplaza por el precio medio de referencia calculado aquí.

@@ -1,0 +1,57 @@
+proyecto_id,nombre,mw,mwh,origen,mes_op_base,mes_op_conservador
+P0011,BESS Arenales,300.0,900.0,pruebas,2026-11-01,2027-02-01
+P0018,BESS Chaca (Proyecto Celda Solar),228.0,912.0,pruebas,2026-11-01,2027-02-01
+P0020,BESS Copiapó Solar,233.0,932.0,pruebas,2027-02-01,2027-05-01
+P0022,BESS - Parque Fotovoltaico Cristales,340.0,1360.0,pruebas,2026-12-01,2027-03-01
+P0024,BESS Doña Antonia,47.0,234.0,pruebas,2026-11-01,2027-02-01
+P0036,BESS Estepa II,230.0,920.0,pruebas,2026-12-01,2027-03-01
+P0039,BESS de Generación Solar – Etapa 2,15.0,30.0,pruebas,2027-03-01,2027-06-01
+P0040,BESS Gran Teno,200.0,800.0,pruebas,2027-02-01,2027-05-01
+P0041,BESS Granja Solar,105.0,420.0,pruebas,2026-11-01,2027-02-01
+P0042,BESS - Parque Híbrido Pampas,340.0,1360.0,pruebas,2027-02-01,2027-05-01
+P0044,BESS Huatacondo,98.0,98.0,pruebas,2026-11-01,2027-02-01
+P0045,BESS II Salvador,20.0,100.0,pruebas,2026-11-01,2027-02-01
+P0046,BESS Kallpa (Ex Santa Lya),57.0,285.0,pruebas,2026-11-01,2027-02-01
+P0058,BESS Los Maitenes,5.0,22.0,pruebas,2026-11-01,2027-02-01
+P0068,BESS Los Quilos,9.0,33.0,pruebas,2026-11-01,2027-02-01
+P0069,BESS Las Salinas,170.0,200.0,pruebas,2027-03-01,2027-06-01
+P0070,BESS - PFV San Andrés II,42.0,210.0,pruebas,2026-11-01,2027-02-01
+P0073,BESS PFV San Ramón,9.0,36.0,pruebas,2026-11-01,2027-02-01
+P0074,BESS Santa Marta,10.0,50.0,pruebas,2026-11-01,2027-02-01
+P0075,BESS Sol de Los Andes,90.0,449.0,pruebas,2026-11-01,2027-02-01
+P0076,BESS Taira,124.0,619.0,pruebas,2026-11-01,2027-02-01
+P0078,BESS Tamarico,90.0,450.0,pruebas,2026-11-01,2027-02-01
+P0084,BESS - PFV Willka,61.0,307.0,pruebas,2026-11-01,2027-02-01
+P0107,PSF BESS Las Violetas,4.0,22.0,pruebas,2026-11-01,2027-02-01
+P0108,Punta de Talca BESS,60.0,240.0,pruebas,2026-11-01,2027-02-01
+P0004,Ampliación Parque Solar Aris - BESS,9.0,40.0,construccion,2027-04-01,2027-08-01
+P0007,BESS - Parque Fotovoltaico Algarrobal 200 MW,200.0,1300.0,construccion,2027-06-01,2027-10-01
+P0010,BESS - Parque Fotovoltaico Andino Los Maitenes,90.0,360.0,construccion,2028-01-01,2028-05-01
+P0013,BESS Atacama II,150.0,600.0,construccion,2027-04-01,2027-08-01
+P0014,BESS Azabache,58.0,232.0,construccion,2027-05-01,2027-09-01
+P0017,BESS Cardonal,20.0,104.0,construccion,2027-05-01,2027-09-01
+P0021,Sistema de Almacenamiento BESS Copihue Nuevo,20.0,80.0,construccion,2027-05-01,2027-09-01
+P0023,BESS Diego de Almagro Sur II,228.0,912.0,construccion,2027-04-01,2027-08-01
+P0025,BESS - Parque Solar Dos Pinos,3.0,12.0,construccion,2027-04-01,2027-08-01
+P0026,BESS DUNE,306.0,1334.0,construccion,2027-08-01,2027-12-01
+P0037,BESS Finis Terrae,100.0,460.0,construccion,2027-11-01,2028-03-01
+P0056,BESS Luna de Verano,300.0,600.0,construccion,2027-04-01,2027-08-01
+P0057,BESS Luz del Norte,141.0,423.0,construccion,2027-04-01,2027-08-01
+P0059,BESS Parque Fotovoltaico Malgarida II,200.0,1000.0,construccion,2027-09-01,2028-01-01
+P0060,BESS Mandarinos,8.0,32.0,construccion,2027-04-01,2027-08-01
+P0062,BESS Mirlo,16.0,82.0,construccion,2027-05-01,2027-09-01
+P0063,BESS Monte Águila,240.0,960.0,construccion,2027-10-01,2028-02-01
+P0064,BESS - PFV Observatorio del Verano,120.0,607.0,construccion,2028-02-01,2028-06-01
+P0065,BESS La Pampina,159.0,636.0,construccion,2027-12-01,2028-04-01
+P0066,BESS - Planta Solar Los Pétalos,9.0,40.0,construccion,2027-04-01,2027-08-01
+P0067,BESS Parque Fotovoltaico Planchón,75.0,300.0,construccion,2027-05-01,2027-09-01
+P0071,BESS San Juan,9.0,45.0,construccion,2027-04-01,2027-08-01
+P0072,BESS - PMG San Marcos,3.0,2.0,construccion,2028-03-01,2028-07-01
+P0077,BESS Tamango,28.0,140.0,construccion,2027-11-01,2028-03-01
+P0079,BESS Tarapacá,336.0,1344.0,construccion,2027-08-01,2027-12-01
+P0081,BESS Valle del Sol,150.0,600.0,construccion,2027-06-01,2027-10-01
+P0082,BESS Valle de los Vientos,36.0,144.0,construccion,2027-06-01,2027-10-01
+P0092,Etapa 1 Atacama Solar – BESS fase III,100.0,400.0,construccion,2027-08-01,2027-12-01
+P0094,Librillo BESS,117.0,585.0,construccion,2027-06-01,2027-10-01
+P0103,El Pelícano BESS,75.0,300.0,construccion,2027-07-01,2027-11-01
+P0113,Sandstone BESS IV (Ex-Patache BESS),300.0,1500.0,construccion,2028-03-01,2028-07-01

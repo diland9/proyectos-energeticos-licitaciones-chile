@@ -1,0 +1,22 @@
+proyecto_id,absorbe,nombre_antes,nombre_despues,mw_antes,mw_despues,ultimo_mes_antes,primer_mes_despues,similitud_titular
+P00240,P00512,Ampliación Central Desierto de Atacama,Central Desierto de Atacama,273.1,273.1,2023-07-01,2023-08-01,100.0
+P00245,P00246,Ampliación Finis Terrae - Etapa I,Ampliación Finis Terrae - Etapa I (Proyecto Fotovoltaico Crucero Este),126.2,126.2,2021-02-01,2021-03-01,100.0
+P00282,P00302,Parque Fotovoltaico Antonia Solar,Parque Fotovoltaico Axel Solar,2.7,2.7,2024-05-01,2024-06-01,100.0
+P00405,P00833,CH Alto Bonito,Central Hidroeléctrica MC3 (Ex-PMG Alto Bonito),2.5,2.5,2022-08-01,2022-09-01,100.0
+P00449,P00448,Parque Solar Coihueco Vicente Méndez Bis,San Carlos Solar,3.0,2.6,2021-07-01,2021-10-01,56.0
+P00452,P00950,Parque Fotovoltaico Colchagua,Parque Fotovoltaico El Loreto,2.7,2.7,2023-06-01,2023-10-01,72.72727272727272
+P00506,P00507,PMGD Dagoberto,Central Dagoberto II,2.9,2.9,2021-01-01,2021-02-01,100.0
+P00533,P00532,Don PMGD FV Las Majadas (ex-Parque Fotovoltaico Pedro),Parque Fotovoltaico Don Enrique,9.0,9.0,2021-05-01,2021-08-01,71.42857142857143
+P00597,P00596,Parque Eólico Camán - Etapa I,Parque Eólico Camán - Etapa 1,145.7,145.7,2022-07-01,2022-08-01,100.0
+P00634,P00636,Parque Eólico Malleco,Parque Eólico Malleco - Fases I y II,273.0,273.0,2021-01-01,2021-02-01,100.0
+P00731,P01188,PMGD FV Campo Lindo Bis,PMGD PFV Pretty Field,2.8,2.8,2021-03-01,2021-04-01,100.0
+P00737,P00449,PMGD FV Coihueco Vicente Méndez,Parque Solar Coihueco Vicente Méndez Bis,3.0,3.0,2021-03-01,2021-04-01,23.529411764705884
+P00744,P00745m2,FV Elena,FV Elena - Etapa I,470.0,470.0,2022-01-01,2022-05-01,100.0
+P00747,P00745m1,FV Elena - Primera Parte,FV Elena - Etapa I,270.0,270.0,2022-03-01,2022-04-01,100.0
+P00980,P00981,Parque Fotovoltaico María Dolores,Parque Fotovoltaico María Dolores IX,9.0,9.0,2023-06-01,2023-07-01,100.0
+P01089,P00509,PE Ochs (Proyecto Eólico Ochs),Las Dalias,2.9,3.0,2022-11-01,2023-01-01,54.54545454545455
+P01165,P00288,Proyecto Fotovoltaico Piduco II,PMGD PFV Las Arboledas (Ex-Planta Fotovoltaica Teno III),3.0,3.0,2023-06-01,2023-10-01,43.47826086956522
+P01177,P00425,PMGD Playero - Etapa III (ex-Parque Solar Fotovoltaico Playero),PMGD Chilener (Ex-PMGD Linares VDN),3.0,3.0,2022-09-01,2022-12-01,53.84615384615385
+P01351,P00250,sector Ampliación Minicentral Hidroeléctrica de pasada Río Damas,Ampliación Central Hidroeléctrica Dos Valles (Ex- Ampliación Minicentral Hidroeléctrica de pasada sector Río Damas),9.0,9.0,2021-08-01,2021-09-01,100.0
+P01496,P00997,PMGD Villa Prat V (Villa Prat II),"Parque Solar Fotovoltaico Membrillo 2,99 MW",2.7,3.0,2021-03-01,2021-06-01,48.648648648648646
+P00505,P00449,PMGD Dadinco,San Carlos Solar,3.0,2.6,2021-09-01,2021-10-01,52.17391304347826

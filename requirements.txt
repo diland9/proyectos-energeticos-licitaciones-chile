@@ -1,0 +1,11 @@
+pdfplumber
+pandas
+numpy
+matplotlib
+geopandas
+shapely
+rapidfuzz
+openpyxl
+pyproj
+python-pptx
+Pillow
